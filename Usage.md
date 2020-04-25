@@ -11,7 +11,7 @@
 4. Save your game
 5. Launch the mod
 6. Click "New Game"
-7. Give the game a name (take note as there wont be a way to retrieve the name once created)
+7. Enter the **same** name that you gave you Aurora save when you created it
 8. Add the users that will be in the game (should line up with the races that you created)
 9. Click "Create Game" and wait for the upload to complete
 10. Now click on "Continue Game"
