@@ -6,17 +6,18 @@
 
 ## Creating a new game:
 1. Launch aurora 4x
-2. Make a new game and create the player races, preferably along with a "placholder" race that comes ahead of the others alphabetically to prevent accidental cheating
-3. Take your turn, and do everything until you would need to time warp
-4. Save your game
-5. Launch the mod
-6. Click "New Game"
-7. Enter the **same** name that you gave you Aurora save when you created it
-8. Add the users that will be in the game (should line up with the races that you created)
-9. Click "Create Game" and wait for the upload to complete
-10. Now click on "Continue Game"
-11. Once it finishes downloading the db (don't worry, your turn is still saved), enter how long you would like to time warp for
-12. Click "Submit Turn" and wait for the upload to finish
+2. Check [this game browser](https://kkingsbe.github.io/AMP-Server-Browser/) to make sure that you pick a game name that is not already in use
+3. Make a new game and create the player races, preferably along with a "placholder" race that comes ahead of the others alphabetically to prevent accidental cheating
+4. Take your turn, and do everything until you would need to time warp
+5. Save your game
+6. Launch the mod
+7. Click "New Game"
+8. Enter the **same** name that you gave you Aurora save when you created it
+9. Add the users that will be in the game (should line up with the races that you created)
+10. Click "Create Game" and wait for the upload to complete
+11. Now click on "Continue Game"
+12. Once it finishes downloading the db (don't worry, your turn is still saved), enter how long you would like to time warp for
+13. Click "Submit Turn" and wait for the upload to finish
 
 ## Continuing an existing game:
 1. Launch the mod
