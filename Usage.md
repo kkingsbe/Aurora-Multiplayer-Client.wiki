@@ -18,9 +18,9 @@
 7. Click "New Game"
 8. Enter the **same** name that you gave you Aurora save when you created it
 9. Add the users that will be in the game (should line up with the races that you created)
-https://github.com/kkingsbe/Aurora-Multiplayer-Client/blob/Dev/screenshots/New%20Game/5.png
+![](https://github.com/kkingsbe/Aurora-Multiplayer-Client/blob/Dev/screenshots/New%20Game/5.png)
 10. Click "Create Game" and wait for the upload to complete
-https://github.com/kkingsbe/Aurora-Multiplayer-Client/blob/Dev/screenshots/New%20Game/6.png
+![](https://github.com/kkingsbe/Aurora-Multiplayer-Client/blob/Dev/screenshots/New%20Game/6.png)
 11. Now click on "Continue Game"
 ![](https://github.com/kkingsbe/Aurora-Multiplayer-Client/blob/Dev/screenshots/Continue%20Game/1.png)
 12. Once it finishes downloading the db (don't worry, your turn is still saved), enter how long you would like to time warp for
