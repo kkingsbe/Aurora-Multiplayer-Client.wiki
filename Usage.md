@@ -30,9 +30,13 @@
 ## Continuing an existing game:
 1. Launch the mod
 2. Click on "Continue Game"
-3. If you are the game creator and it is your turn, it will tell you how long to advance time
-4. Wait for it to download the latest version of the DB
+![](https://github.com/kkingsbe/Aurora-Multiplayer-Client/blob/Dev/screenshots/Continue%20Game/1.png)
+3. Wait for it to download the latest version of the DB
+![](https://github.com/kkingsbe/Aurora-Multiplayer-Client/blob/Dev/screenshots/Continue%20Game/2.png)
+4. If you are the last player, the mod will tell you how long to warp ***after*** you finish your turn
+![](https://github.com/kkingsbe/Aurora-Multiplayer-Client/blob/Dev/screenshots/Continue%20Game/6.png)
 5. Launch aurora and take your turn without advancing time
 6. Save your game inside of aurora
 7. Back inside of the mod, enter how long you would like to time warp for
+![](https://github.com/kkingsbe/Aurora-Multiplayer-Client/blob/Dev/screenshots/Continue%20Game/5.png)
 8. Click "Submit Turn" and wait for the upload to finish
